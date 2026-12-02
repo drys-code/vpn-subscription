@@ -1,14 +1,14 @@
 {
-  "updated_unix": 1796166922,
-  "updated_utc": "2026-12-01T23:15:22Z",
+  "updated_unix": 1796235356,
+  "updated_utc": "2026-12-02T18:15:56Z",
   "source": "https://tiagorrg.github.io/vless-checker/keys.json",
   "checked": 200,
-  "alive_total": 194,
+  "alive_total": 200,
   "alive_filtered": 4,
   "servers": [
-    "vless://235a314a-d480-520e-fcd2-9820cc7b57b9@104.24.68.75:2053?security=tls&type=ws&headerType=none&encryption=none&path=%2Fd0420e4972&host=demsnp.welnax.ir&heartbeatPeriod=30&sni=demsnp.welnax.ir&fp=chrome&alpn=http%2F1.1&fragment=10-30%2C5-15%2Ctlshello#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Bergen-Enkheim%29%20%7C%20%5BBL%5D",
-    "vless://088dfdc6-1afc-cb3e-519a-ff15fe7bdd82@104.16.165.243:2053?security=tls&type=ws&headerType=none&encryption=none&path=%2Fd0420e4972&host=demsnp.welnax.ir&heartbeatPeriod=30&sni=demsnp.welnax.ir&fp=chrome&alpn=http%2F1.1&fragment=10-30%2C5-15%2Ctlshello#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Bergen-Enkheim%29%20%7C%20%5BBL%5D",
-    "vless://31824124-1c4b-fa74-1498-d265bc34eb18@162.159.140.108:2053?security=tls&type=ws&headerType=none&encryption=none&path=%2Fd0420e4972&host=demsnp.welnax.ir&heartbeatPeriod=30&sni=demsnp.welnax.ir&fp=chrome&alpn=http%2F1.1&fragment=10-30%2C5-15%2Ctlshello#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Bergen-Enkheim%29%20%7C%20%5BBL%5D",
-    "vless://31824124-1c4b-fa74-1498-d265bc34eb18@172.66.160.120:2053?security=tls&type=ws&headerType=none&encryption=none&path=%2Fd0420e4972&host=demsnp.welnax.ir&heartbeatPeriod=30&sni=demsnp.welnax.ir&fp=chrome&alpn=http%2F1.1&fragment=10-30%2C5-15%2Ctlshello#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Bergen-Enkheim%29%20%7C%20%5BBL%5D"
+    "vless://a3174fd7-cc06-4134-80ee-ebd585ca4739@195.137.226.41:2053?type=xhttp&security=tls&fp=firefox&sni=neo.netvia.ir&host=neo.netvia.ir&mode=auto&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@141.193.213.21:8443?host=free-server.techsonic.dev&path=%2Ffree-server.techsonic.dev&security=tls&sni=free-server.techsonic.dev&type=ws&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@141.193.213.21:8443?host=free-server.techsonic.dev&path=%2Ffree-server.techsonic.dev&security=tls&sni=free-server.techsonic.dev&type=ws&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://5b716e51-489e-4e97-b5c8-dd10803eff93@188.114.96.3:443?security=tls&sni=snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev&type=ws&host=snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev&path=Telegram%2Bchannel%2B%3A%2B%40pandavpntc&fp=chrome&allowInsecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D"
   ]
 }
