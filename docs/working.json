@@ -1,14 +1,14 @@
 {
-  "updated_unix": 1797912679,
-  "updated_utc": "2026-12-22T04:11:19Z",
+  "updated_unix": 1797939681,
+  "updated_utc": "2026-12-22T11:41:21Z",
   "source": "https://tiagorrg.github.io/vless-checker/keys.json",
   "checked": 81,
   "alive_total": 81,
   "alive_filtered": 4,
   "servers": [
-    "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F&security=tls&encryption=none&host=site.check-looks.space&fp=edge&type=ws&sni=site.check-looks.space&allowInsecure=0&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-    "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.98.0:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20%5BBL%5D",
-    "vless://14288ba3-e8e7-4287-bd29-992eb1c40958@188.114.98.0:443?type=ws&security=tls&sni=ws.holograms.media&alpn=http%2F1.1&host=ws.holograms.media&path=%2Fws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5BBL%5D",
-    "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.98.0:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20%5BBL%5D"
+    "vless://ed809ef1-338d-4355-b9e8-2de0e522202f@188.114.97.6:2095?path=%2F&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@172.67.159.162:443?type=ws&security=tls&sni=abibas.nl.eu.org&host=abibas.nl.eu.org&path=%2Fl33tLhx0SFASG4l9FERJ1g#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%2C%20Bissen%20%7C%20%5BBL%5D",
+    "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F&security=tls&encryption=none&host=site.check-looks.space&fp=edge&type=ws&sni=site.check-looks.space&allowInsecure=0&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D"
   ]
 }
