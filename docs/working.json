@@ -1,14 +1,14 @@
 {
-  "updated_unix": 1797963521,
-  "updated_utc": "2026-12-22T18:18:41Z",
+  "updated_unix": 1797981517,
+  "updated_utc": "2026-12-22T23:18:37Z",
   "source": "https://tiagorrg.github.io/vless-checker/keys.json",
   "checked": 106,
-  "alive_total": 106,
+  "alive_total": 105,
   "alive_filtered": 4,
   "servers": [
-    "vless://166d4362-62c4-4ae4-a8b7-4ccfe808d360@199.34.228.50:443?security=tls&sni=career-dish-diamond-campbell.trycloudflare.com&type=ws&host=career-dish-diamond-campbell.trycloudflare.com&path=%2F203a4e795975a9ea&ed=2560#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Montreal%20%28Ville-Marie%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-    "vless://cf2f070b-5bac-4fed-8e93-73b29eae513f@172.66.44.95:443?type=ws&security=tls&sni=web-k3f9x2.pages.dev&fp=chrome&host=web-k3f9x2.pages.dev&path=%2Fvideo%2FGERGH0BSElgPQRcTDQ8YRA0LXkwLWF5IFQlAAAlWT1QNAh1SUEgAVQUVHEBdWhAVQRcHUlJcUA%3D%3D#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Chiyoda%20City%20%7C%20%5BBL%5D",
-    "vless://bb92a111-892e-48a9-ab64-18e263edd643@104.17.70.206:8443?type=ws&security=tls&fp=360&sni=freenettunneling.sahanwickraramasinghe.tech&host=freenettunneling.sahanwickraramasinghe.tech#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-    "vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@104.16.231.132:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=lay-prairie-corporation-lines.trycloudflare.com&type=ws&headerType=none&host=lay-prairie-corporation-lines.trycloudflare.com&path=%2FAXiiovrXQp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D"
+    "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check-looks.space&security=tls&sni=site.check-looks.space&type=ws&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?type=ws&encryption=none&packetEncoding=xudp&security=tls&sni=site.check-looks.space&path=%2F&host=site.check-looks.space&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D"
   ]
 }
