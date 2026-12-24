@@ -1,14 +1,14 @@
 {
-  "updated_unix": 1798130106,
-  "updated_utc": "2026-12-24T16:35:06Z",
+  "updated_unix": 1798147667,
+  "updated_utc": "2026-12-24T21:27:47Z",
   "source": "https://tiagorrg.github.io/vless-checker/keys.json",
-  "checked": 124,
-  "alive_total": 119,
+  "checked": 103,
+  "alive_total": 103,
   "alive_filtered": 4,
   "servers": [
-    "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?type=ws&encryption=none&packetEncoding=xudp&security=tls&sni=site.check-looks.space&path=%2F&host=site.check-looks.space&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-    "vless://9955847f-fa71-4179-8123-1a30c275f51a@172.67.74.177:8443?type=ws&path=%2F&host=uk.safebridge.ir&security=tls&sni=uk.safebridge.ir&fp=random&alpn=http%2F1.1&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%5BBL%5D",
     "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check-looks.space&security=tls&sni=site.check-looks.space&type=ws&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-    "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F&security=tls&encryption=none&host=site.check-looks.space&fp=edge&type=ws&sni=site.check-looks.space&allowInsecure=0&insecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D"
+    "vless://9955847f-fa71-4179-8123-1a30c275f51a@104.17.129.181:8443?&security=tls&fp=chrome&packet-encoding=xudp&sni=uk.safebridge.ir&type=ws&headerType=none&host=uk.safebridge.ir&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%5BBL%5D",
+    "vless://b1671405-ffaa-4aed-811b-40855d3be66a@188.114.98.0:443?type=xhttp&security=tls&fp=chrome&sni=usa.fortunate.de5.net&host=usa.fortunate.de5.net&mode=packet-up&extra=#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+    "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.99.137:443?fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20%5BBL%5D"
   ]
 }
