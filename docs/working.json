@@ -1,14 +1,14 @@
 {
-  "updated_unix": 1798292842,
-  "updated_utc": "2026-12-26T13:47:22Z",
+  "updated_unix": 1798309681,
+  "updated_utc": "2026-12-26T18:28:01Z",
   "source": "https://tiagorrg.github.io/vless-checker/keys.json",
-  "checked": 84,
-  "alive_total": 84,
+  "checked": 76,
+  "alive_total": 72,
   "alive_filtered": 4,
   "servers": [
     "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-    "vless://640943ce-18c9-4136-bc26-edd525292e1a@104.20.31.27:443?type=ws&security=tls&sni=relieved-alexia-voice-google-7eb68f94.koyeb.app&fp=chrome&host=relieved-alexia-voice-google-7eb68f94.koyeb.app&path=%2Fvless#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-    "vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.37.154:443?type=ws&security=tls&fp=chrome&sni=xx.jimobenpao.com&host=xx.jimobenpao.com&allowInsecure=0&insecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AE%F0%9F%87%A9%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%B9%F0%9F%87%BC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
-    "vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=edge&type=ws&host=xx.jimobenpao.com&path=%2F&alpn=http%2F1.1#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D"
+    "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&encryption=none&fp=firefox&type=ws&sni=site.check-looks.space&host=site.check-looks.space&path=%2F&alpn=http%2F1.1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.96.3:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&alpn=http%2F1.1&type=ws&host=jp3.yohototo.top&path=%2Ftyxyws#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "vless://4574ff5c-01b6-4eb2-a32a-aaaef69a3d62@172.66.40.229:2096?security=tls&type=ws&path=%2F&host=freenettunneling.sahanwickraramasinghe.tech&alpn=http%2F1.1&sni=freenettunneling.sahanwickraramasinghe.tech&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D"
   ]
 }
